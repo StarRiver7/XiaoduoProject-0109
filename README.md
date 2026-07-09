@@ -213,7 +213,7 @@ Final = F × 40 + (A / 5) × 40 + (T / 3) × 20
   - 设计了基于大模型作为裁判（LLM-as-a-Judge）的**一票否决权重算法**。
   - 规划了整体项目的目录结构（`evaluator.py`, `pipeline.py`, `test_pipeline.py`）与模块解耦方案。
 
-#### 2. 主体代码书写层：OpenCode
+#### 2. 主体代码书写层：MimoCode
 
 - **使用场景**：核心功能模块的基础代码（Boilerplate Code）快速生成。
 - **具体贡献**：
